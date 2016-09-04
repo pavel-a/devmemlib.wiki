@@ -15,6 +15,7 @@ See also: the config helper script `libdevmem-config`.
 
 ## Example
 
-TODO
+See files ex1.c, ex1.mk in  the source.
+
 
 
